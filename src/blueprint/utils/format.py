@@ -68,6 +68,4 @@ def format_duration(seconds: float) -> str:
         value, remaining = divmod(remaining, size)
         if value or parts:
             parts.append(f"{value:02d}{name}" if parts else f"{value}{name}")
-        if len(parts) == 2:
-            break
     return "".join(parts) or "0"
